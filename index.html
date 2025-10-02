@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Açaí da Jane — Galeria de Sabores</title>
+  <style>
+    body { margin:0; font-family: Arial, sans-serif; background: #fafafa; color: #333; }
+    header { background: #6a0dad; color: white; padding: 20px; text-align: center; }
+    nav a { color: white; margin: 0 10px; text-decoration: none; font-weight: bold; }
+    .intro { padding: 30px; text-align: center; background: #ffe6f2; }
+    .intro h2 { margin: 0 0 10px; }
+    .galeria { padding: 30px; max-width: 1200px; margin: auto; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+    .card { background: #fff; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.1); padding: 15px; text-align: center; }
+    .card img { width: 100%; height: 180px; object-fit: cover; border-radius: 6px; }
+    .card h3 { margin: 10px 0 5px; font-size: 16px; }
+    .card .detalhes { font-size: 14px; color: #555; margin-bottom: 5px; }
+    .card .preco { font-weight: bold; color: #6a0dad; }
+    footer { text-align: center; padding: 20px; background: #6a0dad; color: white; margin-top: 40px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Açaí da Jane</h1>
+    <nav>
+      <a href="#sabores">Sabores</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <section class="intro">
+    <h2>Delícias em diversos tamanhos e ingredientes!</h2>
+    <p>Explore nossos copos de açaí com frutas, chocolate, granola, castanhas e muito mais. Tudo preparado com carinho pela Jane.</p>
+  </section>
+
+  <section class="galeria" id="sabores">
+    <div class="grid">
+      <div class="card">
+        <img src="/mnt/data/0d5c5559-cef1-4d11-83f0-da27428305c1.png" alt="Açaí com Morango e Creme">
+        <h3>Copo Médio</h3>
+        <div class="detalhes">Morango, creme e açaí puro</div>
+        <div class="preco">R$ 18,00</div>
+      </div>
+      <div class="card">
+        <img src="/mnt/data/c4bb97bd-be49-4e4d-af1b-010437465f72.png" alt="Açaí com Mix de Frutas">
+        <h3>Copo Grande</h3>
+        <div class="detalhes">Mix de frutas frescas, açaí e mel</div>
+        <div class="preco">R$ 25,00</div>
+      </div>
+      <div class="card">
+        <img src="/mnt/data/fe1e24d1-2e1b-40fd-ace1-6df838488811.png" alt="Açaí com Granola e Banana">
+        <h3>Copo Pequeno</h3>
+        <div class="detalhes">Banana, granola e açaí cremoso</div>
+        <div class="preco">R$ 12,00</div>
+      </div>
+      <div class="card">
+        <img src="/mnt/data/2930ddf4-0b6d-43d0-acc8-aa5c60514688.png" alt="Açaí com Chocolate e Bolinhas">
+        <h3>Copo Extra</h3>
+        <div class="detalhes">Chocolate, bolinhas crocantes e açaí</div>
+        <div class="preco">R$ 28,00</div>
+      </div>
+      <div class="card">
+        <img src="/mnt/data/c88b8860-d0b7-4b7e-a3bd-c7a72c540226.png" alt="Açaí com Banana e Morango">
+        <h3>Copo Família</h3>
+        <div class="detalhes">Banana, morango, granola e açaí</div>
+        <div class="preco">R$ 35,00</div>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contato">
+    <p>Peça pelo WhatsApp: <strong>(99) 99999-9999</strong></p>
+    <p>© 2025 Açaí da Jane. Todos os direitos reservados.</p>
+  </footer>
+</body>
+</html>
